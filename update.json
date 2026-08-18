@@ -1,8 +1,8 @@
 {
-  "version": "0.2.6",
-  "download_url": "https://raw.githubusercontent.com/aikagiofficial-stack/SalesManagementConsole-Updates/main/SalesManagementConsole_v0.2.6.exe",
-  "sha256": "3cba1d9a89d0c99fa702d85312f40f7aaacd42452ceaddc73b10afec0817bb10",
-  "size_bytes": 64652165,
+  "version": "1.0.5",
+  "download_url": "https://github.com/aikagiofficial-stack/SalesManagementConsole-Updates/releases/download/v1.0.5/SalesManagementConsole_v1.0.5.exe",
+  "sha256": "f33f48f9b9742757f6c72d65819e7edff6819292fdcc0e51fd445df2dfd7b00c",
+  "size_bytes": 64676127,
   "published_at": "2026-08-18",
-  "release_notes": "Taskbar icon identity and Live Orders synchronization safety improvements."
+  "release_notes": "AI settings now save the global model and OpenAI API Key independently. Switching models no longer clears or replaces the saved API Key."
 }
