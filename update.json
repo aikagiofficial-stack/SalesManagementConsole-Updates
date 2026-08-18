@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "download_url": "https://github.com/aikagiofficial-stack/SalesManagementConsole-Updates/releases/download/v1.0.5/SalesManagementConsole_v1.0.5.exe",
-  "sha256": "f33f48f9b9742757f6c72d65819e7edff6819292fdcc0e51fd445df2dfd7b00c",
-  "size_bytes": 64676127,
+  "version": "1.0.7",
+  "download_url": "https://github.com/aikagiofficial-stack/SalesManagementConsole-Updates/releases/download/v1.0.7/SalesManagementConsole_v1.0.7.exe",
+  "sha256": "19ae0c76880047db0fa7632dd2360d9b0285e313a375115017f8ef3efdff0c2a",
+  "size_bytes": 66355130,
   "published_at": "2026-08-18",
-  "release_notes": "AI settings now save the global model and OpenAI API Key independently. Switching models no longer clears or replaces the saved API Key."
+  "release_notes": "Sales Trend comparisons now show the full historic line. Order Search input sizing and Recent Refunds scrolling are corrected."
 }
