@@ -1,0 +1,8 @@
+{
+  "version": "0.2.6",
+  "download_url": "https://raw.githubusercontent.com/aikagiofficial-stack/SalesManagementConsole-Updates/main/SalesManagementConsole_v0.2.6.exe",
+  "sha256": "3cba1d9a89d0c99fa702d85312f40f7aaacd42452ceaddc73b10afec0817bb10",
+  "size_bytes": 64652165,
+  "published_at": "2026-08-18",
+  "release_notes": "Taskbar icon identity and Live Orders synchronization safety improvements."
+}
