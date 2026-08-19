@@ -1,1 +1,2 @@
 f33f48f9b9742757f6c72d65819e7edff6819292fdcc0e51fd445df2dfd7b00c  SalesManagementConsole_v1.0.5.exe
+c2053896ca5c971a56d808a6b5d3c0ac73e31567532167cd55731ea64d8fff76  SalesManagementConsole_v1.1.8.exe

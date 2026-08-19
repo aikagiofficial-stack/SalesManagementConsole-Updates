@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "download_url": "https://github.com/aikagiofficial-stack/SalesManagementConsole-Updates/releases/download/v1.0.7/SalesManagementConsole_v1.0.7.exe",
-  "sha256": "19ae0c76880047db0fa7632dd2360d9b0285e313a375115017f8ef3efdff0c2a",
-  "size_bytes": 66355130,
-  "published_at": "2026-08-18",
-  "release_notes": "Sales Trend comparisons now show the full historic line. Order Search input sizing and Recent Refunds scrolling are corrected."
+  "version": "1.1.8",
+  "download_url": "https://github.com/aikagiofficial-stack/SalesManagementConsole-Updates/raw/refs/heads/main/SalesManagementConsole_v1.1.8.exe",
+  "sha256": "c2053896ca5c971a56d808a6b5d3c0ac73e31567532167cd55731ea64d8fff76",
+  "size_bytes": 66339383,
+  "published_at": "2026-08-20",
+  "release_notes": "Download Statistics now reliably displays order numbers and paid times, and completed download-evidence results persist between launches."
 }
